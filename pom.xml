@@ -27,7 +27,7 @@
         <jakartaee-api.version>11.0.0</jakartaee-api.version>
         <glassfish.version>8.0.5</glassfish.version>
         <arquillian-glassfish.version>7.1.1</arquillian-glassfish.version>
-        <microprofile-jwt-auth-api.version>2.2</microprofile-jwt-auth-api.version>
+        <microprofile-jwt-auth-api.version>2.2.1</microprofile-jwt-auth-api.version>
         <nimbus-jose-jwt.version>10.11</nimbus-jose-jwt.version>
         <jersey.version>4.0.3</jersey.version>
 
